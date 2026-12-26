@@ -2,15 +2,15 @@
 
 Take machines apart in 3D, run electric and pneumatic circuits, interact with chemical reactions, or let a card listen while you play the kalimba. All of this runs in plain Anki: no add-ons, no internet, fully compatible with AnkiDroid.
 
-[![Short preview: a cannonball goes into orbit, a motor is put into a circuit and opened in 3D, King Midas turns things to gold, all cards run at once](preview.gif)](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@5b2b5329d49a2a643af2f5e1da322218f211cb50/Anki_Study_Session.mp4)
+[![Short preview: a cannonball goes into orbit, a motor is put into a circuit and opened in 3D, King Midas turns things to gold, all cards run at once](preview.gif)](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@cbcb53668d02d4762fd00c88a4a599aa6cb38ec5/Anki_Study_Session.mp4)
 
-**[▶ Watch the video with sound](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@5b2b5329d49a2a643af2f5e1da322218f211cb50/Anki_Study_Session.mp4)** (2:29)
+**[▶ Watch the video with sound](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@cbcb53668d02d4762fd00c88a4a599aa6cb38ec5/Anki_Study_Session.mp4)** (2:29)
 
 These are samples of the note types I made for my own learning. They're tailored to my needs, and I never expected to share them. The cards are only examples: take them apart, put your own content in, and learn your own way.
 
 ## Try it
 
-1. **[Download the example cards](https://github.com/DysnomiaDreams/anki-showcase-deck/raw/HEAD/Anki_Showcase_Deck.apkg)** (9 MB, version 10, 25 December 2026)
+1. **[Download the example cards](https://github.com/DysnomiaDreams/anki-showcase-deck/raw/HEAD/Anki_Showcase_Deck.apkg)** (9 MB, version 11, 26 December 2026)
 2. Open the file with Anki or AnkiDroid.
 3. Start with the subdeck **00 Start here**, or jump straight into any other one.
 
