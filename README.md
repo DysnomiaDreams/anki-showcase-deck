@@ -96,7 +96,7 @@ The note types here are the ones I use myself. What makes them useful every day 
 **A card alone isn't enough.** If you copy only a template, a tap finds nothing. This is what works together, all without add-ons:
 
 1. **Files in Anki's media folder.** Every script, dictionary, map and 3D model is a file in `collection.media`. The names start with `_`, so Anki doesn't treat them as unused.
-2. **Settings.** They name the files a note type loads: `--dict-packs` for dictionaries, `--gl-files` for glossary lists. The usual values of all settings stand in one file, `_code_settings_show_v2.js`; a line in the Styling always wins over it.
+2. **Settings.** They name the files a note type loads: `--dict-packs` for dictionaries, `--gl-files` for glossary lists. The usual values of all settings stand in one file, `_code_settings_show_v3.js`; a line in the Styling always wins over it.
 3. **A hidden list in the first card template.** It names the same files, so an export with media takes them along.
 4. **An order for every tap.** First the note's own *Glossary* field, then the glossary lists and pages, then the dictionary.
 
