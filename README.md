@@ -4,9 +4,9 @@ Normal Anki cards with a glossary behind the words. You fill a gap and grade you
 
 ![Three steps: 1 type the missing word "spark plug", 2 check it and grade yourself, 3 tap the word and a running engine opens in 3D](how-it-works.png)
 
-[![Short preview: a diver is pulled under water and can't breathe; a bus brakes and the passenger flies into the windscreen; a tap is taken apart and still runs; two stone paws, and the lion they belonged to](preview.gif)](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@c01069e9dd5aaf8ac49c6d367a9db4fdad17ecfa/Anki_Study_Session.mp4)
+[![Short preview: a diver is pulled under water and can't breathe; a bus brakes and the passenger flies into the windscreen; a tap is taken apart and still runs; an electric motor runs, is turned around and pulled into its parts](preview.gif)](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@170bea0b781eea166776efe430a53a2499a0469d/Anki_Study_Session.mp4)
 
-**[▶ Watch the video with sound](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@c01069e9dd5aaf8ac49c6d367a9db4fdad17ecfa/Anki_Study_Session.mp4)** (1:54)
+**[▶ Watch the video with sound](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@170bea0b781eea166776efe430a53a2499a0469d/Anki_Study_Session.mp4)** (2:53)
 
 These are samples of the note types I made for my own learning. They're tailored to my needs, and I never expected to share them. The cards are only examples: take them apart, put your own content in, and learn your own way.
 
@@ -26,11 +26,11 @@ These are samples of the note types I made for my own learning. They're tailored
 2. Open the file with Anki or AnkiDroid.
 3. Start with the subdeck **00 Start here**, or jump straight into any other one.
 
-Every card in the video is in there; for the video the windows are enlarged and a few buttons hidden, so you can see the details. Some scenes run faster than on the cards. Works with a recent version of Anki on a computer and with AnkiDroid.
+Every card in the video is in there; for the video the windows are enlarged, and the explanation texts and a few buttons are hidden, so you can see the details. Some scenes run faster than on the cards. Works with a recent version of Anki on a computer and with AnkiDroid.
 
 ## New in version 13
 
-- **A new video**, and the cards made for it: pull a diver under water, brake a bus, take a tap apart while it runs, put out burning oil the right way.
+- **A new video**, and new cards for it: pull a diver under water, brake a bus, take a tap apart while it runs, put out burning oil the right way.
 - **A place with a photo:** two giant paws in Sri Lanka, and the lion that once stood above them.
 - **The lunar eclipse** is now steered by hand: drag the Moon into the shadow.
 
