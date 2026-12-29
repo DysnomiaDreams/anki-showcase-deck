@@ -4,9 +4,9 @@ Normal Anki cards with a glossary behind the words. You fill a gap and grade you
 
 ![Three steps: 1 type the missing word "spark plug", 2 check it and grade yourself, 3 tap the word and a running engine opens in 3D](how-it-works.png)
 
-[![Short preview: a word is typed, checked and tapped, then an engine runs in 3D; a water molecule is built; a washing machine runs once the missing block is in; a heart beats](preview.gif)](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@cbcb53668d02d4762fd00c88a4a599aa6cb38ec5/Anki_Study_Session.mp4)
+[![Short preview: a diver is pulled under water and can't breathe; a bus brakes and the passenger flies into the windscreen; a tap is taken apart and still runs; two stone paws, and the lion they belonged to](preview.gif)](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@c01069e9dd5aaf8ac49c6d367a9db4fdad17ecfa/Anki_Study_Session.mp4)
 
-**[▶ Watch the video with sound](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@cbcb53668d02d4762fd00c88a4a599aa6cb38ec5/Anki_Study_Session.mp4)** (2:29)
+**[▶ Watch the video with sound](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@c01069e9dd5aaf8ac49c6d367a9db4fdad17ecfa/Anki_Study_Session.mp4)** (1:54)
 
 These are samples of the note types I made for my own learning. They're tailored to my needs, and I never expected to share them. The cards are only examples: take them apart, put your own content in, and learn your own way.
 
@@ -22,11 +22,17 @@ These are samples of the note types I made for my own learning. They're tailored
 
 ## Try it
 
-1. **[Download the example cards](https://github.com/DysnomiaDreams/anki-showcase-deck/raw/HEAD/Anki_Showcase_Deck.apkg)** (10 MB, version 12, 29 December 2026)
+1. **[Download the example cards](https://github.com/DysnomiaDreams/anki-showcase-deck/raw/HEAD/Anki_Showcase_Deck.apkg)** (10 MB, version 13, 29 December 2026)
 2. Open the file with Anki or AnkiDroid.
 3. Start with the subdeck **00 Start here**, or jump straight into any other one.
 
-Every card in the video is in there; for the video the windows are enlarged and a few buttons hidden, so you can see the details. The video is older than the deck and doesn't show the new cards yet. Works with a recent version of Anki on a computer and with AnkiDroid.
+Every card in the video is in there; for the video the windows are enlarged and a few buttons hidden, so you can see the details. Some scenes run faster than on the cards. Works with a recent version of Anki on a computer and with AnkiDroid.
+
+## New in version 13
+
+- **A new video**, and the cards made for it: pull a diver under water, brake a bus, take a tap apart while it runs, put out burning oil the right way.
+- **A place with a photo:** two giant paws in Sri Lanka, and the lion that once stood above them.
+- **The lunar eclipse** is now steered by hand: drag the Moon into the shadow.
 
 ## New in version 12
 
@@ -37,7 +43,7 @@ Every card in the video is in there; for the video the windows are enlarged and 
 
 ## What's inside
 
-89 example cards, one subdeck per note type:
+94 example cards, one subdeck per note type:
 
 ![Six cards: an engine in 3D, the hydraulic circuit of a car lift, a beating heart, a knot to tie, a table to mix things on, and a live star map with Orion](preview.png)
 
@@ -48,7 +54,7 @@ Every card in the video is in there; for the video the windows are enlarged and 
 | **3D models on Anki cards** | tap the answer of a sentence and the machine opens: turn, run and take apart an engine, a gearbox, a differential, a relay, a motor, a battery, a shock absorber, a jack, a steam engine; or find the piece that is missing | 01 Sentences |
 | **Chemistry and the periodic table** | burn methane bond by bond, build molecules and atoms yourself, mix twelve household and lab things in a glass, turn a molecule, see an element's place in the table | 01 Sentences |
 | **Biology simulations** | repair a pancreas cell so that it releases insulin, pull the diaphragm and breathe, copy DNA, watch the mitral valve open and shut | 01 Sentences |
-| **Anki geography** | drag Italy and Japan to their place on the map | 02 Map |
+| **Anki geography** | drag Italy and Japan to their place on the map; look at a photo of a place and see what used to be there | 02 Map, 01 Sentences |
 | **Electrical circuits** | pick the missing part from the menu, add the missing wire, run the circuit, measure it, build your own; hold a running motor, a relay or a fuse to open it in 3D | 03 Circuits |
 | **Pneumatic circuits** | turn on the air, press the button and watch the cylinder move; lay the missing hose; hold a part to see its symbol and a cut through the real one | 03 Circuits |
 | **Hydraulics** | lift a van, a car or a motorbike and watch pressure and oil; put the missing valve in before a hose bursts | 03 Circuits |
@@ -57,8 +63,8 @@ Every card in the video is in there; for the video the windows are enlarged and 
 | **Labelled images** | label a volcano, similar to image occlusion, in several languages | 04 Labelled image |
 | **Anki sky map and astronomy** | find constellations in a live star map you can move and zoom, steer the Moon through the shadow of the Earth | 05 Stars, 01 Sentences |
 | **Computer science** | fill in the table of a logic gate, open it and look inside; train a small neural network | 06 Computer science, 01 Sentences |
-| **Maths and physics** | solve a problem step by step, drop balls until they form a bell curve, fire Newton's cannon into orbit, push a swing, let a tyre float on water | 07 Maths, 01 Sentences |
-| **Things you do by hand** | tie a clove hitch, open a lock with a key, close a zip, see why a drain doesn't smell | 01 Sentences |
+| **Maths and physics** | solve a problem step by step, drop balls until they form a bell curve, fire Newton's cannon into orbit, push a swing, let a tyre float on water, brake a bus, pull a diver under | 07 Maths, 01 Sentences |
+| **Things you do by hand** | tie a clove hitch, open a lock with a key, close a zip, take a tap apart, put out burning oil, see why a drain doesn't smell | 01 Sentences |
 | **Music** | play "Korobeiniki" or "Ode to Joy" on the kalimba while the card listens through the microphone and shows every wrong note; hear and see a polyrhythm | 08 Kalimba, 01 Sentences |
 | **Mythology** | tap King Midas and watch his story, drawn in the style of a Greek vase | 01 Sentences |
 | **Language learning** | one card, up to four languages, typed answers | 01 Sentences |
@@ -84,7 +90,7 @@ The note types here are the ones I use myself. What makes them useful every day 
 **A card alone isn't enough.** If you copy only a template, a tap finds nothing. This is what works together, all without add-ons:
 
 1. **Files in Anki's media folder.** Every script, dictionary, map and 3D model is a file in `collection.media`. The names start with `_`, so Anki doesn't treat them as unused.
-2. **Settings.** They name the files a note type loads: `--dict-packs` for dictionaries, `--gl-files` for glossary lists. The usual values of all settings stand in one file, `_code_settings_show_v1.js`; a line in the Styling always wins over it.
+2. **Settings.** They name the files a note type loads: `--dict-packs` for dictionaries, `--gl-files` for glossary lists. The usual values of all settings stand in one file, `_code_settings_show_v2.js`; a line in the Styling always wins over it.
 3. **A hidden list in the first card template.** It names the same files, so an export with media takes them along.
 4. **An order for every tap.** First the note's own *Glossary* field, then the glossary lists and pages, then the dictionary.
 
@@ -133,6 +139,7 @@ Free, [CC BY-SA 4.0](LICENSE): use, change and share it, link back here and keep
 | Dictionary, also the one you build with `make_dictionary.py` | Wiktionary contributors via kaikki.org, shortened | CC BY-SA 4.0 |
 | Facts and names | Wikidata | CC0 |
 | Maps | Natural Earth | public domain |
+| Photo of Sigiriya | [Ryan.Kartzke, Flickr](https://www.flickr.com/photos/155319444@N06/41534928634/), made smaller | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | Protein shapes | Protein Data Bank | CC0 |
 | Melodies and text | Beethoven, Schiller, Russian folk tune | public domain |
 | Fonts | see `_fonts_ofl_v1.txt` and `_fonts_ofl_latin_v1.txt` in the deck | SIL Open Font License 1.1 |
