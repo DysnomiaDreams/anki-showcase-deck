@@ -4,9 +4,9 @@ Normal Anki cards with a glossary behind the words. You fill a gap and grade you
 
 ![Three steps: 1 type the missing word "spark plug", 2 check it and grade yourself, 3 tap the word and a running engine opens in 3D](how-it-works.png)
 
-[![Short preview: a diver is pulled under water and can't breathe; a bus brakes and the passenger flies into the windscreen; a tap is taken apart and still runs; an electric motor runs, is turned around and pulled into its parts](preview.gif)](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@170bea0b781eea166776efe430a53a2499a0469d/Anki_Study_Session.mp4)
+[![Short preview: a diver is pulled under water and can't breathe; a bus brakes and the passenger flies into the windscreen; a tap is taken apart and still runs; an electric motor runs, is turned around and pulled into its parts](preview.gif)](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@878047d8fc658a2345aca69121a81915fe93a11e/Anki_Study_Session.mp4)
 
-**[▶ Watch the video with sound](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@170bea0b781eea166776efe430a53a2499a0469d/Anki_Study_Session.mp4)** (2:53)
+**[▶ Watch the video with sound](https://cdn.jsdelivr.net/gh/DysnomiaDreams/anki-showcase-deck@878047d8fc658a2345aca69121a81915fe93a11e/Anki_Study_Session.mp4)** (2:53)
 
 These are samples of the note types I made for my own learning. They're tailored to my needs, and I never expected to share them. The cards are only examples: take them apart, put your own content in, and learn your own way.
 
