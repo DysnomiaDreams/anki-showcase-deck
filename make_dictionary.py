@@ -9,8 +9,8 @@ YOU NEED   Python 3.8 or newer, nothing else. About 1 GB of free memory for a bi
 3 COPY     everything in that folder into Anki's folder collection.media, then start Anki again and sync.
            Windows: %APPDATA%\\Anki2\\(profile)\\collection.media   Mac: ~/Library/Application Support/Anki2/(profile)/collection.media
            Linux: ~/.local/share/Anki2/(profile)/collection.media
-4 TELL the note type: Browse > Cards > Styling, change this line and save (in every note type that should use it):
-           --dict-packs: "de_v10 en es";     which dictionaries, in this order; name_vN = this version of the files
+4 TELL the note type: Browse > Cards > Styling, put this line at the very end and save (in every note type that should use it):
+           :root { --dict-packs: "de_v10 en es"; }     which dictionaries, in this order; name_vN = this version of the files
 Files never change under the same name on other devices, so take a higher version number each time you build again.
 
 SETTINGS (change them here)"""
@@ -135,7 +135,7 @@ def main():
         o.write(head % (base + 'index', json.dumps({'m': about, 'k': first}, ensure_ascii=False)))
     mb = sum(os.path.getsize(os.path.join(OUT, f)) for f in os.listdir(OUT) if f.startswith(base)) / 1e6
     print('%d words, %d files, %.1f MB in the folder "%s". Next: step 3 at the top of this script.' % (len(keys), len(first) + 1, mb, OUT))
-    print('Line for the Styling:  --dict-packs: "%s_v%d ...";' % (name, version))
+    print('Line for the Styling:  :root { --dict-packs: "%s_v%d ..."; }' % (name, version))
 
 
 if __name__ == '__main__':
